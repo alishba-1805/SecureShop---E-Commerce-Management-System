@@ -1,0 +1,2 @@
+1 | jao phli furst ma | Pending | None
+2 | kia chahti ho | resolved | wohi jo tm chahti

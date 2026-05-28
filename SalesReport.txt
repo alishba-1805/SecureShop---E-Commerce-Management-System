@@ -1,0 +1,2 @@
+Product ID: 1, Name:  CHOCOLATE   100      90       SNACKS
+2  ICECREAM, Quantity Sold: 0, Revenue: 0

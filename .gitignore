@@ -1,0 +1,20 @@
+# Binaries and Executables
+*.exe
+*.o
+*.obj
+*.out
+
+# Compiler/IDE configurations
+.vscode/
+.idea/
+.vs/
+CMakeSettings.json
+out/
+build/
+
+# Temporary data files / runtime logs
+otp.txt
+cart.txt
+temp.txt
+product_temp.txt
+secureshop.exe
